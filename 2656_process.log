@@ -1,0 +1,7 @@
+[2026-02-02 03:33:13] [START] 开始阅读代码
+[2026-02-02 03:33:28] [INFO] 语言类型: nodejs
+[2026-02-02 03:33:28] [COMPLETE] 步骤2: 阅读代码完成
+[2026-02-02 03:34:04] [INFO] 包名: @iflow-mcp/jordandalton_restcsvmcpserver
+[2026-02-02 03:34:04] [INFO] bin key: iflow-mcp-jordandalton-restcsvmcpserver
+[2026-02-02 03:34:53] [SUCCESS] 本地测试成功, 获取到24个工具
+[2026-02-02 03:34:53] [INFO] 测试环境变量: RESTCSV_API_KEY=test-key-12345
